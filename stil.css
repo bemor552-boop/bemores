@@ -88,7 +88,7 @@ footer .alt{border-top:1px solid #343c4b;margin-top:22px;padding-top:14px;font-s
 @media(max-width:720px){.ust{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;gap:10px}.ara{order:3;flex-basis:100%;max-width:none}
 .hizli a span{display:none}.banner{grid-template-columns:1fr}.banner .resim{display:none}.banner .yazi{padding:26px 22px}
 .kutular{display:none}.detay{grid-template-columns:1fr;padding:14px}.izgara{grid-template-columns:repeat(2,1fr);gap:10px}
-.raf{grid-auto-columns:160px}.guven .ic{grid-template-columns:1fr 1fr}footer .kolon{grid-template-columns:1fr}.metin{padding:20px 18px}}
+.raf{grid-auto-columns:160px}.guven .ic{grid-template-columns:repeat(2,minmax(0,1fr))}.guven div div{overflow-wrap:anywhere}footer .kolon{grid-template-columns:1fr}.metin{padding:20px 18px}}
 
 .afis{position:relative;border-radius:16px;overflow:hidden;min-width:0}
 .afis .serit{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.afis .serit::-webkit-scrollbar{display:none}
