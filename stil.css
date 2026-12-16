@@ -89,3 +89,28 @@ footer .alt{border-top:1px solid #343c4b;margin-top:22px;padding-top:14px;font-s
 .hizli a span{display:none}.banner{grid-template-columns:1fr}.banner .resim{display:none}.banner .yazi{padding:26px 22px}
 .kutular{display:none}.detay{grid-template-columns:1fr;padding:14px}.izgara{grid-template-columns:repeat(2,1fr);gap:10px}
 .raf{grid-auto-columns:160px}.guven .ic{grid-template-columns:1fr 1fr}footer .kolon{grid-template-columns:1fr}.metin{padding:20px 18px}}
+
+.afis{position:relative;border-radius:16px;overflow:hidden;min-width:0}
+.afis .serit{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.afis .serit::-webkit-scrollbar{display:none}
+.afis .banner{flex:0 0 100%;min-width:0;border-radius:0;scroll-snap-align:start;text-decoration:none;min-height:330px}
+.afis .banner .yazi{padding:30px 20px 46px 64px}.afis .banner .resim{padding:20px 64px 40px 10px}
+.afis .banner h2{font-size:clamp(1.25rem,2.4vw,1.8rem);line-height:1.2;margin:12px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.afis .banner .tutar{font-size:1.5rem;font-weight:800;margin:0 0 14px;opacity:1}.afis .banner .btn{padding:11px 20px;font-size:.95rem}
+.afis .banner .resim img{transform:none;object-fit:contain}
+.noktalar{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center}
+.noktalar button{border:0;background:none;padding:8px 4px;cursor:pointer}.noktalar button:before{content:"";display:block;width:9px;height:9px;border-radius:9px;background:rgba(255,255,255,.55);transition:width .2s}
+.noktalar button.secili:before{width:24px;background:#fff}
+.t1{background:linear-gradient(120deg,#17324d,#2f6690)}.t2{background:linear-gradient(120deg,#7a2e4d,#b5526f)}.t3{background:linear-gradient(120deg,#14532d,#2f7d52)}
+.t4{background:linear-gradient(120deg,#4c2f7a,#7652ad)}.t5{background:linear-gradient(120deg,#8a3d12,#bd5d20)}
+.katlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px}
+.katlar a{text-decoration:none;text-align:center;font-weight:600;font-size:.86rem;line-height:1.3}
+.katlar img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--cizgi);border-radius:16px;margin-bottom:7px;padding:8px;transition:border-color .15s}
+.katlar a:hover{color:var(--vurgu)}.katlar a:hover img{border-color:var(--vurgu)}.katlar small{display:block;color:var(--soluk);font-weight:500}
+.rafk{position:relative}.rafk>.ok{z-index:2;top:38%}.rafk>.ok.sol{left:-8px}.rafk>.ok.sag{right:-8px}.rafk>.ok[hidden]{display:none}
+.sekmeler{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:14px}.sekmeler::-webkit-scrollbar{display:none}
+.sekmeler button{flex:none;border:1px solid var(--cizgi);background:#fff;border-radius:999px;padding:8px 14px;font-size:.85rem;font-weight:600;color:#374151;cursor:pointer}
+.sekmeler button[aria-selected=true]{background:var(--koyu);border-color:var(--koyu);color:#fff}
+.vitrin button:focus-visible,.vitrin a:focus-visible,.bolum button:focus-visible{outline:3px solid #2f6690;outline-offset:2px}
+@media(max-width:720px){.afis .banner{grid-template-columns:1.25fr 1fr;min-height:235px}.afis .banner .yazi{padding:20px 6px 38px 18px}
+.afis .banner .resim{display:flex;padding:14px 14px 36px 4px}.afis .banner h2{font-size:1.08rem}.afis .banner h1{font-size:1.25rem}.afis .banner .tutar{font-size:1.2rem}
+.afis>.ok,.rafk>.ok{display:none}.katlar{display:flex;overflow-x:auto;gap:10px}.katlar a{flex:0 0 92px;font-size:.78rem}}
